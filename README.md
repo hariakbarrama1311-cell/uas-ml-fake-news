@@ -4,7 +4,7 @@ Proyek UAS Machine Learning, Program Studi Sistem Informasi, UIN Imam Bonjol Pad
 
 **Topik:** Klasifikasi biner (REAL vs FAKE)
 **Dataset:** `data/news.csv` (6.335 berita; 6.060 setelah duplikat dihapus)
-**Anggota:** [isi nama & NIM]
+**Anggota:** Hari Akbar Ramadhani, Alfi Sukri, Kasfu Khabir
 
 ## Metode
 - Preprocessing: gabung judul + teks, huruf kecil, hapus URL/angka/simbol
